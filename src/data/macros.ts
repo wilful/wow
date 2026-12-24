@@ -494,14 +494,6 @@ export const classMacros: Record<string, Macro[]> = {
       tags: ['ледяное копье', 'ice lance', 'стоп-каст', 'stopcasting', 'маг', 'шар'],
       popular: true,
     },
-    {
-      id: 'ice-lance',
-      title: 'Ледяное копье',
-      description:
-        'Просто читает ледяное копье с иконкой и подсказкой заклинания — удобная отдельная кнопка, если стоп-каст нужен не всегда.',
-      code: '#showtooltip Ледяное копье\n/cast Ледяное копье',
-      tags: ['ледяное копье', 'ice lance', 'урон', 'маг', 'мороз'],
-    },
   ],
   WLK: [
     {
@@ -642,7 +634,6 @@ export const macroNames: Record<string, string> = {
   'remove-curse': 'Снятие проклятия',
   'blink-stopcast': 'Скачок',
   'ice-lance-stopcast': 'Стоп+Копье',
-  'ice-lance': 'Ледяное копье',
   'fear-focus': 'Страх',
   'curse-tongues-focus': 'Проклятие',
   'shadow-bolt-pet': 'Стрела тьмы',
